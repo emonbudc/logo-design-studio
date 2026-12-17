@@ -21,6 +21,7 @@ Choose the smallest workflow that fully serves the request:
 - **Full identity:** brand is new, strategic context is missing, or the logo is foundational.
 - **Redesign:** inspect what exists, identify what must be retained or corrected, then evolve it.
 - **App/product icon:** prioritize silhouette, small-size legibility, platform fit, and icon-only recognition.
+- **Illustrative app icon:** when the brief, audience, or a user reference calls for a rich, colourful, detailed app-store style (gradient tile, device ecosystem, bold central symbol), follow `references/illustrative-app-icon.md` instead of forcing minimalism. Establish early whether the user wants a minimal mark or an illustrative icon; if concepts are rejected, change territory or style — never repeat the same device/cursor ideas with minor variations.
 - **Review/audit:** assess an existing logo against the quality gates in `references/quality-checklist.md`.
 
 Ask only for essential missing information. If the user says “you decide”, make reasonable creative decisions and state the assumptions briefly. Do not burden users with a long questionnaire.

@@ -17,6 +17,7 @@ design-thinking and execution process, from brand discovery to production handof
 - Colour psychology, palette roles, contrast, and one-colour fallbacks
 - Minimalist, premium identity direction without generic AI-looking effects
 - Responsive logo systems, app icons, and favicons
+- Illustrative colourful app-icon direction (gradient tile, device ecosystem, bold central symbol) when the brief calls for it
 - Image-generation prompt engineering with explicit exclusions
 - Iterative critique: silhouette, 16 px, one-colour, light/dark, shelf tests
 - SVG/PNG production guidance and honest final handoff
@@ -66,6 +67,7 @@ logo-design-studio/
 │   ├── typography.md
 │   ├── shape-and-geometry.md
 │   ├── app-icon-favicon.md
+│   ├── illustrative-app-icon.md
 │   ├── prompt-engineering.md
 │   ├── production-handoff.md
 │   └── quality-checklist.md
